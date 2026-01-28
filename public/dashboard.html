@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FAQ Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>FAQ Dashboard</h2>
+
+    <button onclick="toggleForm()">➕ Add Question</button>
+
+    <!-- Add FAQ Form -->
+    <div id="faqForm" style="display:none; margin-top:20px;">
+        <input type="text" id="question" placeholder="Enter Question">
+        <textarea id="answer" placeholder="Enter Answer"></textarea>
+        <button onclick="addFAQ()">Save FAQ</button>
+    </div>
+
+    <hr style="margin:30px 0; border-color:#1e293b">
+
+    <h3>All Questions</h3>
+    <div id="faqList"></div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    loadFAQsForDashboard();
+</script>
+
+</body>
+</html>
